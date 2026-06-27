@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">My<span class="accent">Portfolio</span></a>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="name">Your Name</span></h1>
+          <p class="lead">I build beautiful and functional websites.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">See my work</a>
+            <a href="#contact" class="btn outline">Contact me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="profile-card">Your Photo</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I am a web developer who loves crafting interactive experiences. I specialize in HTML, CSS, and JavaScript.</p>
+        <ul class="skills">
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive Design</li>
+          <li>UX &amp; Accessibility</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card" data-title="Project One" data-desc="A short description of project one." data-link="#">
+            <div class="card-image">Image</div>
+            <h3>Project One</h3>
+            <p>Short summary of this project.</p>
+            <button class="btn ghost open-project">Details</button>
+          </article>
+
+          <article class="card" data-title="Project Two" data-desc="A short description of project two." data-link="#">
+            <div class="card-image">Image</div>
+            <h3>Project Two</h3>
+            <p>Short summary of this project.</p>
+            <button class="btn ghost open-project">Details</button>
+          </article>
+
+          <article class="card" data-title="Project Three" data-desc="A short description of project three." data-link="#">
+            <div class="card-image">Image</div>
+            <h3>Project Three</h3>
+            <p>Short summary of this project.</p>
+            <button class="btn ghost open-project">Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Your Name — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <a id="modal-link" class="btn primary" target="_blank">Visit</a>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
